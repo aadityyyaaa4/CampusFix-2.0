@@ -46,6 +46,6 @@ The tenant/timing changes have a generated additive migration at `drizzle/0002_t
 
 ## Deployment and handoff
 
-The current deployment is <https://campusfix-7xjm3mpn.manus.space>. Its confirmed visibility is owner-only; it is not yet available to public visitors. Code changes in this workspace are not live until saved and explicitly published. GitHub has not been connected, following the owner's instruction.
+The current deployment is https://campusfix-9020-1068754253532.asia-south1.run.app. Its confirmed visibility is owner-only; it is not yet available to public visitors. Code changes in this workspace are not live until saved and explicitly published. GitHub has not been connected, following the owner's instruction.
 
 No custom domain is connected. Domain configuration needs an exact registered hostname and proof of DNS control; do not represent DNS targets as already configured. The app runs as one shared service/database rather than per-college servers.
